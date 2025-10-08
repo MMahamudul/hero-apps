@@ -4,7 +4,7 @@ import AppsData from '../../component/AppsData/AppsData';
 import useApps from '../../hooks/useApps';
 
 const Home = () => {
-    const {apps, loading, error} = useApps()
+    const {apps, /* loading, error */} = useApps()
     const homeData = apps.slice(0,8)
     return (
         <div>
