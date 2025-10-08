@@ -1,14 +1,16 @@
 import React from 'react';
 import { MdOutlineFileDownload } from "react-icons/md";
 import { IoMdStar } from "react-icons/io";
+import { Link } from 'react-router';
 
 const AppsData = ({data}) => {
     /* const {image,title, companyName,id,description,size, reviews, ratingAvg, downloads}= data; */
-    const {image,title, downloads, ratingAvg}= data;
-    
+    const {image,title, downloads, ratingAvg, id,}= data;
+
     return (
         <div>
-            <div className="card w-70 bg-gray-50 shadow-sm p-4 border-gray-400">
+            <Link to={`/details/${id}`}>
+                        <div className="card w-70 bg-gray-50 shadow-sm p-4 border-gray-400">
   <figure>
     <img className='h-[275px] w-full rounded-xl'
       src={image}
@@ -26,6 +28,9 @@ const AppsData = ({data}) => {
     </div>
   </div>
 </div>
+            
+            </Link>
+
         </div>
     );
 };
