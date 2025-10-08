@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://picsum.photos/200/200?1",
+    "title": "FocusFlow",
+    "companyName": "NeuroSync Labs",
+    "id": 1,
+    "description": "This focus app takes the proven Pomodoro technique and makes it even more practical for modern lifestyles. Instead of just setting a timer, it builds a complete environment for deep work, minimizing distractions and maximizing concentration. Users can create custom work and break intervals, track how many sessions they complete each day, and review detailed statistics about their focus habits over time. The design is minimal and calming, reducing cognitive load so you can focus entirely on the task at hand. Notifications gently let you know when to pause and when to resume, helping you maintain a healthy rhythm between work and rest.\n\nA unique feature of this app is the integration of task lists with timers. You can assign each task to a specific Pomodoro session, making your schedule more structured. The built-in analytics show not only how much time you’ve worked but also which tasks consumed the most energy. The app also includes optional background sounds such as white noise, nature sounds, or instrumental music to create a distraction-free atmosphere.\n\nFor people who struggle with procrastination, the app provides motivational streaks and achievements. Completing multiple Pomodoro sessions unlocks milestones, giving a sense of accomplishment. Whether you’re studying for exams, coding, writing, or handling office work, the app adapts to your routine. By combining focus tracking, task management, and motivational tools, FocusFlow ensures that you not only work harder but also smarter.",
+    "size": 85,
+    "reviews": 2400,
+    "ratingAvg": 4.6,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1030 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?2",
+    "title": "FitTrack AI",
+    "companyName": "WellMind Labs",
+    "id": 2,
+    "description": "FitTrack AI transforms personal fitness by combining biometric data with adaptive workout intelligence. Instead of offering static routines, it learns from your movements, heart rate, and recovery patterns to create personalized sessions that evolve with your progress. The app’s interface highlights your goals each day, keeping motivation high without overwhelming you with numbers.\n\nEvery activity is analyzed in real time, providing immediate feedback on your form, pace, and consistency. The recovery tracker ensures you rest appropriately, preventing burnout and injuries. Integrated nutrition suggestions complement your exercise data, making wellness holistic rather than fragmented.\n\nUsers can challenge friends, unlock rewards for milestones, and sync with smartwatches for detailed health metrics. Whether you’re training for a marathon or just starting a fitness journey, FitTrack AI acts like a personal coach in your pocket — adaptive, intuitive, and science-driven.",
+    "size": 120,
+    "reviews": 3100,
+    "ratingAvg": 4.8,
+    "downloads": 820000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 890 },
+      { "name": "5 star", "count": 1710 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?3",
+    "title": "EduMate",
+    "companyName": "BrightPath Learning",
+    "id": 3,
+    "description": "EduMate redefines how students learn by turning lessons into dynamic, interactive journeys. Instead of reading static pages, learners experience personalized pathways shaped by their pace and strengths. The app’s adaptive quizzes pinpoint knowledge gaps and instantly suggest micro-lessons for improvement.\n\nFor teachers, EduMate provides real-time analytics dashboards that show student engagement and performance trends. Parents can view progress summaries, making it easier to support learning at home. The design is colorful yet clean, promoting clarity and focus.\n\nGamification keeps learning fun—students earn badges, unlock levels, and build streaks for consistency. With support for multiple languages and subjects, EduMate brings quality education to everyone, everywhere.",
+    "size": 95,
+    "reviews": 1850,
+    "ratingAvg": 4.3,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 690 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?4",
+    "title": "TravelGo",
+    "companyName": "Skyline Ventures",
+    "id": 4,
+    "description": "TravelGo simplifies trip planning by merging flight deals, hotel bookings, and itinerary management into one seamless experience. The app uses real-time data to find spontaneous travel opportunities, allowing users to explore the world on a budget. You can set flexible date alerts, track price drops, and compare flight options across multiple platforms.\n\nBeyond bookings, TravelGo offers AI-generated travel guides that adjust to your preferences — from hidden local gems to must-see attractions. Built-in offline maps ensure you’re never lost, even in areas without internet access.\n\nThe interface emphasizes discovery: swipe through curated destinations, view immersive 360° photos, and read genuine traveler stories. For adventurers and weekend explorers alike, TravelGo turns every journey into a story worth remembering.",
+    "size": 60,
+    "reviews": 950,
+    "ratingAvg": 4.1,
+    "downloads": 210000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 370 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?5",
+    "title": "PhotoNova",
+    "companyName": "PixelForge Inc.",
+    "id": 5,
+    "description": "PhotoNova isn’t just another photo editor—it’s a creativity engine. Powered by AI, it enhances your images while preserving artistic intent. Users can automatically adjust lighting, fix blemishes, or completely reimagine scenes using smart background replacement.\n\nThe app’s real-time preview makes editing intuitive: drag a slider, and you see your photo evolve instantly. A curated library of film-like filters gives your photos personality without overdoing it. Whether you’re a hobbyist or a professional, PhotoNova’s non-destructive editing lets you experiment freely.\n\nIt also supports batch editing, RAW formats, and seamless cloud sync. You can even export directly to social media with automatic aspect ratio adjustments. PhotoNova combines the power of professional software with the simplicity of a mobile app, redefining mobile photography.",
+    "size": 130,
+    "reviews": 7200,
+    "ratingAvg": 4.7,
+    "downloads": 1900000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 350 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 4150 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?6",
+    "title": "NoteSync",
+    "companyName": "CloudBridge",
+    "id": 6,
+    "description": "NoteSync is built for thinkers, creators, and professionals who need their ideas to travel with them. Every note—whether text, image, or voice—is encrypted, synchronized, and accessible across all your devices in seconds. Its minimalist design focuses on clarity and function, keeping distractions away while you write.\n\nYou can organize notes into notebooks, tag ideas, and even collaborate in real time with teammates. Handwriting recognition turns scanned pages into editable text, making it perfect for students or researchers.\n\nUnlike traditional note apps, NoteSync integrates with task managers and calendars, creating a single productivity ecosystem. The app ensures that nothing important gets lost, no matter where you are.",
+    "size": 75,
+    "reviews": 2100,
+    "ratingAvg": 4.4,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 290 },
+      { "name": "4 star", "count": 720 },
+      { "name": "5 star", "count": 810 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?7",
+    "title": "MindEase",
+    "companyName": "Serenity Apps",
+    "id": 7,
+    "description": "MindEase is a mindfulness and meditation app designed to reduce stress and promote calm through guided practice. Its sessions are crafted by psychologists and meditation experts, ensuring balance between science and serenity. Users can choose from quick 5-minute resets to deep 30-minute meditations depending on their mood and schedule.\n\nEach session adapts to your emotional state, which you log before starting. Over time, MindEase builds a wellness profile that recommends breathing techniques, affirmations, and sleep sounds tailored to you.\n\nThe app’s serene visuals, ambient music, and progress tracker make meditation not just a habit, but a lifestyle. MindEase gently guides you toward emotional stability, clarity, and peace — one breath at a time.",
+    "size": 100,
+    "reviews": 4000,
+    "ratingAvg": 4.9,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 640 },
+      { "name": "5 star", "count": 2960 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?8",
+    "title": "Shoply",
+    "companyName": "UrbanCart Technologies",
+    "id": 8,
+    "description": "Shoply acts as your intelligent shopping companion, scanning thousands of online stores to find the best prices and discounts in real time. It doesn’t just compare — it learns your preferences, tracks your wishlists, and alerts you when items drop in price.\n\nA built-in spending tracker visualizes your habits, helping you budget smarter without sacrificing convenience. The app’s AI recommendations feel human, offering product suggestions based on trends and personal style rather than ads.\n\nFrom fashion to gadgets, Shoply centralizes everything into a clean, intuitive dashboard. It’s like having a personal shopper and financial advisor combined — saving you time, money, and effort with every purchase.",
+    "size": 90,
+    "reviews": 5100,
+    "ratingAvg": 4.5,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 240 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 520 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 2740 }
+    ]
+  }
+]
