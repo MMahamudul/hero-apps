@@ -9,7 +9,7 @@ const AppsData = ({data}) => {
   <figure>
     <img className='h-[275px] w-full rounded-xl'
       src={image}
-      alt="Shoes" />
+      alt="App" />
   </figure>
   <div className="card-body">
     <h2 className="card-title">

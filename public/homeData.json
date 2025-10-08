@@ -142,5 +142,440 @@
       { "name": "4 star", "count": 1300 },
       { "name": "5 star", "count": 2740 }
     ]
-  }
+  },
+  {
+    "image": "https://picsum.photos/200/200?9",
+    "title": "HabitPulse",
+    "companyName": "ZenLoop Studios",
+    "id": 9,
+    "description": "HabitPulse makes building habits feel effortless by combining data visualization with behavioral psychology. Instead of simple checklists, it creates rhythm-based streaks that adjust to your lifestyle. You can track daily routines, view long-term consistency graphs, and receive subtle nudges when motivation dips.\n\nThe app’s algorithm learns which times of day you’re most productive and reschedules reminders accordingly. It also rewards persistence through visual milestones, turning self-improvement into a game.\n\nDetailed insights show which habits contribute most to your well-being. Whether you’re trying to drink more water, exercise, or read daily, HabitPulse helps you build routines that stick for life.",
+    "size": 70,
+    "reviews": 2800,
+    "ratingAvg": 4.7,
+    "downloads": 640000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 940 },
+      { "name": "5 star", "count": 1250 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?10",
+    "title": "LangBuddy",
+    "companyName": "PolyGlot AI",
+    "id": 10,
+    "description": "LangBuddy reimagines language learning through real conversation. Powered by AI speech analysis, it helps you practice pronunciation, grammar, and cultural context with feedback that feels human. Each lesson adapts dynamically, creating new scenarios every time you speak.\n\nThe app also features story-based learning: you progress by completing missions and dialogues in your target language. Built-in voice recognition provides instant corrections, making practice natural and engaging.\n\nLangBuddy supports over 25 languages and even regional accents. Whether you’re preparing for travel or mastering fluency, it makes language learning fun, personal, and deeply effective.",
+    "size": 115,
+    "reviews": 3900,
+    "ratingAvg": 4.8,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2470 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?11",
+    "title": "WorkHive",
+    "companyName": "FlowSpace Systems",
+    "id": 11,
+    "description": "WorkHive turns remote collaboration into a smooth and organized experience. It integrates chat, project tracking, and time management in one interface. Unlike traditional project apps, it focuses on team harmony — making sure communication stays efficient and non-intrusive.\n\nEach workspace comes with built-in focus modes that mute distractions while tracking real productivity metrics. AI summaries keep everyone aligned without long meetings.\n\nWorkHive is perfect for startups, remote teams, or freelancers who want structure without rigidity. It’s where creativity and productivity finally meet halfway.",
+    "size": 140,
+    "reviews": 2400,
+    "ratingAvg": 4.5,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 820 },
+      { "name": "5 star", "count": 950 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?12",
+    "title": "SleepScape",
+    "companyName": "DreamCore Labs",
+    "id": 12,
+    "description": "SleepScape is your personal sleep coach designed to optimize rest through sound science and soundscapes. It monitors sleep cycles using motion and sound detection, offering insights on how deep or light your rest truly is.\n\nBeyond tracking, SleepScape actively improves sleep quality. Customizable bedtime routines, guided relaxations, and AI-generated ambient music help calm the mind. Over time, the app learns your habits and suggests adjustments — like reducing screen exposure or caffeine before bed.\n\nWith its peaceful visuals and smart analytics, SleepScape ensures that when you rest, your mind and body truly recover.",
+    "size": 105,
+    "reviews": 3100,
+    "ratingAvg": 4.6,
+    "downloads": 760000,
+    "ratings": [
+      { "name": "1 star", "count": 160 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 870 },
+      { "name": "5 star", "count": 1580 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?13",
+    "title": "Cookly",
+    "companyName": "TastyTech",
+    "id": 13,
+    "description": "Cookly makes home cooking smarter, simpler, and far more fun. Using AI recipe matching, it recommends meals based on the ingredients you already have. You can scan your fridge and get instant dinner ideas without wasting food.\n\nStep-by-step video guides and built-in timers ensure even beginners can cook confidently. The calorie and nutrition calculator helps maintain healthy eating without extra apps.\n\nUsers can save family recipes, share them with others, and even auto-generate shopping lists. With Cookly, every meal becomes a personalized experience — creative, efficient, and delicious.",
+    "size": 90,
+    "reviews": 5100,
+    "ratingAvg": 4.7,
+    "downloads": 920000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1150 },
+      { "name": "5 star", "count": 3120 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?14",
+    "title": "WriteWise",
+    "companyName": "Inkwell AI",
+    "id": 14,
+    "description": "WriteWise acts as a personal writing coach powered by advanced natural language processing. It analyzes your text for tone, clarity, and rhythm — helping you sound confident and natural. Writers, marketers, and students use it to sharpen their communication instantly.\n\nThe app offers real-time suggestions, contextual rephrasing, and AI-driven grammar feedback. It even adjusts your tone depending on audience — professional, friendly, or persuasive.\n\nWhether crafting emails or novels, WriteWise transforms the writing process into a creative dialogue rather than correction fatigue.",
+    "size": 80,
+    "reviews": 6200,
+    "ratingAvg": 4.9,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 4580 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?15",
+    "title": "FinPilot",
+    "companyName": "LedgerWave",
+    "id": 15,
+    "description": "FinPilot simplifies personal finance through automation and insight. It tracks expenses, categorizes spending, and predicts future trends using AI forecasting. Instead of raw data, you get stories about your money — where it goes, and how to make it grow.\n\nIt supports multi-account syncing, cryptocurrency wallets, and investment tracking. Budgeting feels effortless thanks to auto-generated summaries and spending alerts.\n\nFinPilot transforms financial anxiety into awareness. For individuals or small business owners, it’s a complete financial co-pilot that brings peace of mind and smarter decisions.",
+    "size": 95,
+    "reviews": 4300,
+    "ratingAvg": 4.6,
+    "downloads": 870000,
+    "ratings": [
+      { "name": "1 star", "count": 170 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 380 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2650 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?16",
+    "title": "CodeSprint",
+    "companyName": "DevNest",
+    "id": 16,
+    "description": "CodeSprint helps developers master new skills through micro challenges and interactive coding sessions. It transforms learning into an active, gamified journey — with live leaderboards, code reviews, and AI-assisted hints.\n\nThe app supports multiple languages including JavaScript, Python, and C++. Progress reports visualize growth across skills and concepts.\n\nCodeSprint creates a community for learners to share, compete, and grow together. It’s not just coding practice — it’s a full ecosystem of motivation and mastery.",
+    "size": 125,
+    "reviews": 3800,
+    "ratingAvg": 4.7,
+    "downloads": 740000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 340 },
+      { "name": "4 star", "count": 950 },
+      { "name": "5 star", "count": 2160 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?17",
+    "title": "Moodify",
+    "companyName": "NeuroTone Labs",
+    "id": 17,
+    "description": "Moodify uses sound frequencies and adaptive playlists to influence your emotional state. Whether you need calm, energy, or focus, it generates soundscapes tuned to your brainwave patterns.\n\nUsers can select guided modes like ‘Deep Focus’ or ‘Relax Recovery’. Over time, Moodify learns your preferences and refines sessions automatically.\n\nIt blends neuroscience and art into a therapeutic experience. For anyone overwhelmed by modern life, Moodify is an audio sanctuary in your pocket.",
+    "size": 85,
+    "reviews": 2700,
+    "ratingAvg": 4.5,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 810 },
+      { "name": "5 star", "count": 1320 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?18",
+    "title": "TripPlanner 360",
+    "companyName": "VoyageWorks",
+    "id": 18,
+    "description": "TripPlanner 360 creates immersive travel itineraries powered by AI. You enter your destination, interests, and timeframe — it designs a personalized route complete with transport, restaurants, and local attractions.\n\nOffline maps, currency converters, and translator tools make it your all-in-one travel companion. Users can share itineraries with friends or book directly from the app.\n\nTripPlanner 360 makes exploring effortless, allowing travelers to focus on experiences, not logistics.",
+    "size": 110,
+    "reviews": 5200,
+    "ratingAvg": 4.6,
+    "downloads": 890000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 3110 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?19",
+    "title": "BreatheSpace",
+    "companyName": "MindSync Studios",
+    "id": 19,
+    "description": "BreatheSpace is a mindfulness app focused on conscious breathing and emotional awareness. Guided exercises help reduce stress, anxiety, and fatigue through structured breathing sessions.\n\nEach breathing pattern is backed by research in neuroscience and physiology. Users can track improvements in mood and heart rate over time.\n\nBreatheSpace turns every minute into a reset button, empowering you to take control of your mind and emotions — anytime, anywhere.",
+    "size": 60,
+    "reviews": 3000,
+    "ratingAvg": 4.8,
+    "downloads": 670000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1830 }
+    ]
+  },
+  
+  {
+    "image": "https://picsum.photos/200/200?20",
+    "title": "FitTrack Pro",
+    "companyName": "CoreSync Labs",
+    "id": 20,
+    "description": "FitTrack Pro is a holistic fitness companion that bridges smart data with everyday workouts. It doesn’t just count steps — it understands patterns in your activity, sleep, and recovery. Through seamless integration with wearables, it generates custom fitness plans that adapt dynamically to your progress.\n\nThe app’s AI coach gives real-time feedback on form, rest intervals, and heart rate zones. Whether you’re lifting, running, or practicing yoga, it ensures your effort aligns with your goals.\n\nWith its sleek interface and deep analytics, FitTrack Pro turns training into science — helping you evolve physically and mentally, one session at a time.",
+    "size": 120,
+    "reviews": 5800,
+    "ratingAvg": 4.7,
+    "downloads": 990000,
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 260 },
+      { "name": "3 star", "count": 430 },
+      { "name": "4 star", "count": 1180 },
+      { "name": "5 star", "count": 3710 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?21",
+    "title": "NoteNest",
+    "companyName": "CloudMuse",
+    "id": 21,
+    "description": "NoteNest is more than a digital notebook — it’s a thinking platform. Combining handwriting recognition, markdown support, and AI-powered organization, it lets you capture ideas in the way that feels most natural.\n\nYou can draw, type, or dictate notes, and NoteNest automatically categorizes them into smart folders. A semantic search engine finds your ideas by meaning, not just keywords.\n\nPerfect for students, creatives, or professionals, NoteNest transforms scattered thoughts into structured insight. It’s like having a second brain that’s always organized, synced, and ready.",
+    "size": 85,
+    "reviews": 4900,
+    "ratingAvg": 4.8,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 160 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 330 },
+      { "name": "4 star", "count": 970 },
+      { "name": "5 star", "count": 3240 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?22",
+    "title": "MindMapper",
+    "companyName": "IdeaFlow Technologies",
+    "id": 22,
+    "description": "MindMapper brings visual thinking to life with interactive mind maps that adapt as you brainstorm. The app makes idea organization intuitive — just tap to expand thoughts, connect nodes, or color-code relationships.\n\nIt syncs with cloud storage and integrates seamlessly with tools like Notion and Google Drive. The real-time collaboration feature allows teams to map ideas together during meetings or creative sessions.\n\nFrom product design to academic research, MindMapper helps turn complex thinking into clarity, structure, and action.",
+    "size": 70,
+    "reviews": 4200,
+    "ratingAvg": 4.6,
+    "downloads": 680000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 990 },
+      { "name": "5 star", "count": 2560 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?23",
+    "title": "StudyStream",
+    "companyName": "EduLab Interactive",
+    "id": 23,
+    "description": "StudyStream is designed to make learning consistent and social. It combines live focus rooms, study timers, and accountability groups for students around the world. Whether preparing for exams or working on long projects, it keeps you connected and motivated.\n\nGamified achievements and streak trackers transform studying from isolation into shared progress. You can also join themed sessions like ‘Deep Work’ or ‘Language Hour’ for specific goals.\n\nWith StudyStream, focus becomes a shared experience, not a lonely struggle.",
+    "size": 95,
+    "reviews": 3500,
+    "ratingAvg": 4.7,
+    "downloads": 620000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 860 },
+      { "name": "5 star", "count": 2060 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?24",
+    "title": "EcoTrack",
+    "companyName": "GreenShift Analytics",
+    "id": 24,
+    "description": "EcoTrack empowers users to live sustainably through personalized environmental insights. It calculates your daily carbon footprint based on travel, consumption, and energy habits — then suggests small, impactful changes.\n\nThe app also connects to local recycling centers, electric charging stations, and green brands. Weekly challenges make eco-friendly living a habit, not a chore.\n\nWith data-driven motivation, EcoTrack transforms awareness into real-world action, helping individuals contribute meaningfully to a healthier planet.",
+    "size": 100,
+    "reviews": 4400,
+    "ratingAvg": 4.8,
+    "downloads": 770000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 970 },
+      { "name": "5 star", "count": 2820 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?25",
+    "title": "VoiceMate",
+    "companyName": "SonicAI",
+    "id": 25,
+    "description": "VoiceMate is an AI-powered voice assistant built for productivity and accessibility. Unlike traditional assistants, it adapts to your tone and phrasing, learning your preferences over time.\n\nYou can dictate notes, control smart devices, or even automate workflows — all by speaking naturally. Its multilingual speech model allows seamless switching between languages.\n\nVoiceMate’s privacy-first design ensures all voice data stays encrypted locally. It’s not just smart — it’s secure, personal, and truly conversational.",
+    "size": 130,
+    "reviews": 5700,
+    "ratingAvg": 4.6,
+    "downloads": 960000,
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 270 },
+      { "name": "3 star", "count": 390 },
+      { "name": "4 star", "count": 1150 },
+      { "name": "5 star", "count": 3670 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?26",
+    "title": "Artify Studio",
+    "companyName": "Visionary Tools",
+    "id": 26,
+    "description": "Artify Studio merges creativity with technology, allowing anyone to generate artwork using AI-driven styles. Users can upload sketches or prompts and watch them transform into professional-grade designs in seconds.\n\nIt supports layers, brush customization, and collaborative editing. Artists can blend manual creativity with AI suggestions to experiment freely.\n\nArtify Studio empowers both beginners and professionals to create without boundaries — the perfect fusion of art and algorithm.",
+    "size": 150,
+    "reviews": 6500,
+    "ratingAvg": 4.8,
+    "downloads": 1020000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 1080 },
+      { "name": "5 star", "count": 4470 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?27",
+    "title": "ReadFlow",
+    "companyName": "WordStream Media",
+    "id": 27,
+    "description": "ReadFlow condenses complex articles, books, and research papers into digestible insights. Using natural language processing, it identifies key points, tone, and relevance — giving you the essence of content in minutes.\n\nThe app includes a personal library, offline access, and adjustable reading speeds. You can highlight sections and export summaries to note apps.\n\nFor students, journalists, and busy readers, ReadFlow is the ultimate shortcut to staying informed without drowning in information.",
+    "size": 75,
+    "reviews": 4200,
+    "ratingAvg": 4.7,
+    "downloads": 680000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 910 },
+      { "name": "5 star", "count": 2630 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?28",
+    "title": "TaskPilot",
+    "companyName": "Zenith Labs",
+    "id": 28,
+    "description": "TaskPilot combines time management, goal-setting, and focus tracking into one seamless experience. Its minimal interface encourages clarity — each task is color-coded by urgency and energy level.\n\nIt supports smart scheduling, collaborative checklists, and performance analytics. The AI assistant can auto-plan your day based on priority and available time.\n\nTaskPilot doesn’t just help you do more — it helps you do what matters most, efficiently and mindfully.",
+    "size": 80,
+    "reviews": 3800,
+    "ratingAvg": 4.6,
+    "downloads": 620000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2310 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?29",
+    "title": "SoundMind",
+    "companyName": "TheraWave",
+    "id": 29,
+    "description": "SoundMind blends psychology and sound therapy to reduce stress and improve focus. Each session adapts its audio frequencies to your real-time heart rate and breathing pattern.\n\nUsers can choose from guided meditations, focus tracks, or restorative sleep programs. Progress charts visualize emotional balance over time.\n\nDesigned by neuroscientists and therapists, SoundMind is where science meets serenity — a sound journey toward mental clarity.",
+    "size": 95,
+    "reviews": 4600,
+    "ratingAvg": 4.8,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 930 },
+      { "name": "5 star", "count": 3080 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?30",
+    "title": "GoalGrid",
+    "companyName": "FocusMetric",
+    "id": 30,
+    "description": "GoalGrid transforms big dreams into actionable plans. It breaks goals into measurable steps, visualizing your progress through graphs and milestones. Each goal can be linked to daily habits, tasks, or reminders.\n\nAI analytics assess your consistency and motivation trends, helping you understand when you’re most productive. The design is sleek and adaptive, blending motivation with mindfulness.\n\nWhether you’re saving money, learning a skill, or building discipline, GoalGrid keeps your ambitions structured and achievable.",
+    "size": 100,
+    "reviews": 5300,
+    "ratingAvg": 4.7,
+    "downloads": 910000,
+    "ratings": [
+      { "name": "1 star", "count": 190 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 360 },
+      { "name": "4 star", "count": 1050 },
+      { "name": "5 star", "count": 3480 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/200/200?31",
+    "title": "DailyZen",
+    "companyName": "SoulSpace Studio",
+    "id": 31,
+    "description": "DailyZen delivers mindfulness in micro doses — short reflections, guided meditations, and gratitude prompts designed for busy lives. Each day, it offers a theme centered on peace, focus, or compassion.\n\nOver time, it adapts to your emotional rhythm and suggests the right content at the right moment. A gentle reminder system keeps mindfulness consistent without pressure.\n\nDailyZen helps you pause, breathe, and realign with yourself — one calm moment at a time.",
+    "size": 60,
+    "reviews": 3100,
+    "ratingAvg": 4.8,
+    "downloads": 640000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 720 },
+      { "name": "5 star", "count": 1880 }
+    ]
+  },
+  {
+  "image": "https://picsum.photos/200/200?31",
+  "title": "EcoTrack",
+  "companyName": "GreenPulse Technologies",
+  "id": 31,
+  "description": "EcoTrack helps individuals and businesses monitor and reduce their environmental impact through smart tracking and actionable insights. The app measures your daily carbon footprint by analyzing transportation habits, energy usage, and consumption patterns. It provides visual dashboards that show how small lifestyle changes — such as biking to work or reducing plastic use — contribute to a healthier planet.\n\nOne of EcoTrack’s standout features is its integration with smart devices and IoT data. It can automatically sync with electric meters, fitness trackers, and even shopping receipts to calculate emissions more accurately. Users can also set sustainability goals and join local eco-challenges, where communities compete to lower their collective footprints.\n\nFor those seeking motivation, EcoTrack includes a reward system where eco-friendly actions earn points that can be redeemed for discounts on sustainable brands. The app turns climate awareness into a daily habit, empowering people to take meaningful steps toward sustainability. Whether you’re an individual trying to live greener or a company striving for CSR transparency, EcoTrack brings data-driven accountability to the environmental movement.",
+  "size": 115,
+  "reviews": 4900,
+  "ratingAvg": 4.8,
+  "downloads": 1240000,
+  "ratings": [
+    { "name": "1 star", "count": 210 },
+    { "name": "2 star", "count": 240 },
+    { "name": "3 star", "count": 380 },
+    { "name": "4 star", "count": 950 },
+    { "name": "5 star", "count": 3120 }
+  ]
+}
+
 ]
+
