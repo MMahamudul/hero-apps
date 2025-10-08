@@ -10,7 +10,7 @@ const useApps = () =>{
 
     useEffect(()=>{
         setLoading(true)
-        axios('./homeData.json')
+        axios('../homeData.json')
         .then(data=>setApps(data.data))
         .catch(err =>setError(err))
         .finally(()=>setLoading(false))

@@ -4,12 +4,14 @@ import AppsData from '../../component/AppsData/AppsData';
 import useApps from '../../hooks/useApps';
 
 const Home = () => {
-    const {apps, /* loading, error */} = useApps()
+    const {apps, loading} = useApps()
     const homeData = apps.slice(0,8)
+    if(loading) return <p>Loading....</p>
     return (
         <div>
             <h1 className='text-center mt-14 text-4xl font-bold'>Trending Apps</h1>
             <p className='text-center mb-12 mt-3 text-[#627382]'>Explore All Trending Apps on the Market developed by us</p>
+            
                 <div 
                     className='grid lg:grid-cols-4 grid-cols-1 gap-4 my-6 w-6xl'>
                     {homeData.map(data =><AppsData key={data.id}
