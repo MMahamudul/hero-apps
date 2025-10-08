@@ -5,9 +5,10 @@ import { IoMdStar } from "react-icons/io";
 const AppsData = ({data}) => {
     /* const {image,title, companyName,id,description,size, reviews, ratingAvg, downloads}= data; */
     const {image,title, downloads, ratingAvg}= data;
+    
     return (
         <div>
-            <div className="card bg-gray-200 w-70 shadow-sm p-3 ">
+            <div className="card w-70 bg-gray-50 shadow-sm p-4 border-gray-400">
   <figure>
     <img className='h-[275px] w-full rounded-xl'
       src={image}
