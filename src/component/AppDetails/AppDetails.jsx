@@ -5,6 +5,11 @@ import { PiDownloadSimpleBold } from "react-icons/pi";
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import { MdRateReview } from "react-icons/md";
 import { XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from 'recharts';
+import Swal from 'sweetalert2';
+import withReactContent from 'sweetalert2-react-content';
+
+const MySwal = withReactContent(Swal);
+
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -31,7 +36,6 @@ const AppDetails = () => {
     if (installedList) {
       const isDuplicate = installedList.some((el) => el.id === filteredItem.id);
       if (isDuplicate) {
-        alert('Already Exist');
         setIsInstalled(true);
         return;
       }
@@ -42,6 +46,11 @@ const AppDetails = () => {
 
     localStorage.setItem('appList', JSON.stringify(updatedList));
     setIsInstalled(true); 
+    Swal.fire({
+    title: "Installed Successfully",
+    icon: "success",
+    draggable: true
+    });
   };
 
   return (

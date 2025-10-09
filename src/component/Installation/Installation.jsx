@@ -4,6 +4,10 @@ import { useState } from 'react';
 import { PiDownloadSimpleBold } from "react-icons/pi";
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import { MdRateReview } from "react-icons/md";
+import Swal from 'sweetalert2';
+import withReactContent from 'sweetalert2-react-content';
+
+const MySwal = withReactContent(Swal);
 
 const Installation = () => {
     const [appList, setAppList] = useState([]);
@@ -29,6 +33,11 @@ const Installation = () => {
         let updatedList = installedList.filter(el =>el.id !== id);
         setAppList(updatedList);
         localStorage.setItem('appList', JSON.stringify(updatedList))
+        Swal.fire({
+  title: "Uninstalled Successfully!",
+  icon: "success",
+  draggable: true
+});
 
     }
     return (
