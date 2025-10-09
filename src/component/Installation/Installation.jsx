@@ -52,7 +52,7 @@ const Installation = () => {
                     </div>
                 </div>
                 <div>
-                    {sortedItem.map(app=><div className="card card-side bg-base-100 shadow-sm mt-10 mb-2 border p-2 flex items-center justify-between">
+                    {sortedItem.map(app=><div key={app.id} className="card card-side bg-base-100 shadow-sm mt-10 mb-2 border p-2 flex items-center justify-between">
                         <figure className='w-[150px] h-[150px] rounded-xl'>
                             <img
                             src={app.image}
