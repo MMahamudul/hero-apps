@@ -8,7 +8,13 @@ import Flag from '../../component/Flag/Flag';
 const Home = () => {
     const {apps, loading} = useApps()
     const homeData = apps.slice(0,8)
-    if(loading) return <p>Loading....</p>
+    if(loading) return <div >
+    <span className="loading loading-bars loading-xs"></span>
+<span className="loading loading-bars loading-sm"></span>
+<span className="loading loading-bars loading-md"></span>
+<span className="loading loading-bars loading-lg"></span>
+<span className="loading loading-bars loading-xl"></span>
+    </div>
     return (
         
         <div>
