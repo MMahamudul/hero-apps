@@ -32,7 +32,10 @@ export const router = createBrowserRouter([{
             Component:AppDetails
         },
 
-
+        {
+            path:'*',
+            Component:Errorpage
+        }
     ]
 }
 ])

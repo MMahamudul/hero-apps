@@ -1,85 +1,117 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams } from 'react-router';
 import useApps from '../../hooks/useApps';
 import { PiDownloadSimpleBold } from "react-icons/pi";
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import { MdRateReview } from "react-icons/md";
-import { XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Legend, Bar, Rectangle } from 'recharts';
+import { XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from 'recharts';
 
 const AppDetails = () => {
+  const { id } = useParams();
+  const { apps, loading } = useApps();
+  const filteredItem = apps.find((element) => String(element.id) === id);
 
-    const {id} = useParams();
-    const {apps, loading} = useApps();
-    const filteredItem = apps.find((element)=> String(element.id) === id);
-    if (loading) return <p>Loading...</p>
-    const {image, title, companyName, description, size, reviews, ratingAvg, downloads, ratings}= filteredItem || {};
-    const handleAddToInstallation = ()=>{
+  const [isInstalled, setIsInstalled] = useState(false);
 
-        const installedList = JSON.parse(localStorage.getItem('appList'));
-        let updatedList = [];
-        if(installedList){
-            const isDuplicate = installedList.some(el=>el.id === filteredItem.id );
-            if(isDuplicate) return alert('Already Exist')
-            updatedList = [...installedList, filteredItem];
-        }else{
-            updatedList.push(filteredItem);
-        }
+  useEffect(() => {
+    
+    const installedList = JSON.parse(localStorage.getItem('appList')) || [];
+    const isAlreadyInstalled = installedList.some((el) => el.id === filteredItem?.id);
+    setIsInstalled(isAlreadyInstalled);
+  }, [filteredItem]);
 
-        localStorage.setItem('appList', JSON.stringify(updatedList))
+  if (loading) return <p>Loading...</p>;
 
+  const { image, title, companyName, description, size, reviews, ratingAvg, downloads, ratings } = filteredItem || {};
 
+  const handleAddToInstallation = () => {
+    const installedList = JSON.parse(localStorage.getItem('appList'));
+    let updatedList = [];
+
+    if (installedList) {
+      const isDuplicate = installedList.some((el) => el.id === filteredItem.id);
+      if (isDuplicate) {
+        alert('Already Exist');
+        setIsInstalled(true);
+        return;
+      }
+      updatedList = [...installedList, filteredItem];
+    } else {
+      updatedList.push(filteredItem);
     }
-    return (
+
+    localStorage.setItem('appList', JSON.stringify(updatedList));
+    setIsInstalled(true); 
+  };
+
+  return (
+    <div>
+      <div className='flex flex-1 gap-10 mt-15'>
         <div>
-                <div className='flex flex-1 gap-10 mt-15'>
-            
-            <div >
-                <img src={image} className='w-[350px] h-[350px]' alt="app" />
-            </div>
-            <div>
-                <h1 className='text-5xl font-bold mb-5'>{title}</h1>
-                <p className='text-sm'>Developed by <span className='bg-gradient-to-r from-[#6f42c1] to-[#8a63d2] bg-clip-text text-transparent '>{companyName}</span></p>
-                
-               <div className='flex gap-8 mt-15'>
-                    <div className='flex flex-col justify-center items-center'><span className='text-3xl text-[#54CF68]'><PiDownloadSimpleBold /></span><span className='text-sm'>Downloads</span ><span className='text-3xl font-bold'>{downloads}</span></div>
-                    <div className='flex flex-col justify-center items-center'><span className='text-3xl text-[#FF8811] '><MdOutlineStarPurple500 /></span><span className='text-sm'>Average Rating</span> <span className='text-3xl font-bold'>{ratingAvg}</span></div>
-                    <div className='flex flex-col justify-center items-center'><span className='text-3xl text-[#9F62F2]'><MdRateReview /></span><span className='text-sm'>Total Reviews </span><span className='text-3xl font-bold' >{reviews}</span></div>
-               </div>
-               <button onClick={()=>handleAddToInstallation()} className='btn btn-success mt-18 text-white text-lg px-4'>Install Now <span>({size} MB)</span></button>
-            </div>
-           
-                </div>
-                <div>
-                <h1 className='my-3 text-lg font-semibold'>Description</h1>
-                <p className='my-3 text-justify text-[#627382]'>{description}</p>
-            </div>
-            <div className='space-y-6'>
-                <h3 className='my-3 text-lg font-semibold'>Ratings</h3>
-                <div className='bg-base-100 rounded-xl h-80 p-1'>
-
-                <ResponsiveContainer width="100%" height="100%">
-                    <BarChart
-                layout="vertical"
-                    data={ratings}
-                    margin={{ top: 20, right: 30, left: 50, bottom: 20 }}
-                    >
-                    <CartesianGrid strokeDasharray="3 3" />
-                <XAxis type="number" domain={[0, 12000]} />
-                <YAxis type="category" dataKey="name" />
-                    <Tooltip />
-                <Bar dataKey="count" fill="#FF8C00" barSize={30} />
-                    </BarChart>
-                </ResponsiveContainer>
-
-                    
-                                                        
-
-                </div>
-
-            </div>
+          <img src={image} className='w-[350px] h-[350px]' alt="app" />
         </div>
+
+        <div>
+          <h1 className='text-5xl font-bold mb-5'>{title}</h1>
+          <p className='text-sm'>
+            Developed by{" "}
+            <span className='bg-gradient-to-r from-[#6f42c1] to-[#8a63d2] bg-clip-text text-transparent '>
+              {companyName}
+            </span>
+          </p>
+
+          <div className='flex gap-8 mt-15'>
+            <div className='flex flex-col justify-center items-center'>
+              <span className='text-3xl text-[#54CF68]'><PiDownloadSimpleBold /></span>
+              <span className='text-sm'>Downloads</span>
+              <span className='text-3xl font-bold'>{downloads}</span>
+            </div>
+            <div className='flex flex-col justify-center items-center'>
+              <span className='text-3xl text-[#FF8811]'><MdOutlineStarPurple500 /></span>
+              <span className='text-sm'>Average Rating</span>
+              <span className='text-3xl font-bold'>{ratingAvg}</span>
+            </div>
+            <div className='flex flex-col justify-center items-center'>
+              <span className='text-3xl text-[#9F62F2]'><MdRateReview /></span>
+              <span className='text-sm'>Total Reviews</span>
+              <span className='text-3xl font-bold'>{reviews}</span>
+            </div>
+          </div>
+
         
-    );
+          <button
+            onClick={handleAddToInstallation}
+            disabled={isInstalled}
+            className={`btn mt-18 text-white text-lg px-4 ${
+              isInstalled ? 'btn-disabled bg-gray-200 border-gray-400 cursor-not-allowed' : 'btn-success'
+            }`}
+          >
+            {isInstalled ? 'Installed' : <>Install Now <span>({size} MB)</span></>}
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <h1 className='my-3 text-lg font-semibold'>Description</h1>
+        <p className='my-3 text-justify text-[#627382]'>{description}</p>
+      </div>
+
+      <div className='space-y-6'>
+        <h3 className='my-3 text-lg font-semibold'>Ratings</h3>
+        <div className='bg-base-100 rounded-xl h-80 p-1'>
+          <ResponsiveContainer width="100%" height="100%">
+            <BarChart layout="vertical" data={ratings} margin={{ top: 20, right: 30, left: 50, bottom: 20 }}>
+              <CartesianGrid strokeDasharray="3 3" />
+              <XAxis type="number" domain={[0, 12000]} />
+              <YAxis type="category" dataKey="name" />
+              <Tooltip />
+              <Bar dataKey="count" fill="#FF8C00" barSize={30} />
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default AppDetails;

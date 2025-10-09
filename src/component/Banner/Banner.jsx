@@ -22,11 +22,11 @@ const Banner = () => {
 
         
         <div className="mt-6 flex justify-center gap-4 flex-wrap">
-          <Link to="https://play.google.com/store/games?device=windows&pli=1" className="btn btn-outline bg-white border border-gray-300 shadow-sm px-4 py-2 rounded-lg flex items-center gap-2 hover:bg-gray-100">
+          <Link to="https://play.google.com/store/games?device=windows&pli=1" className="btn btn-outline bg-white border border-gray-300 shadow-sm px-4 py-3 rounded-lg flex items-center gap-2 hover:bg-gray-100">
            <span className='text-2xl text-[#0BDF74]'><IoLogoGooglePlaystore /></span><span className='text-xl'>Google Play</span>
           </Link>
 
-          <Link to="https://www.apple.com/fi/app-store/" className=" btn btn-outline bg-white border border-gray-300 shadow-sm px-4 py-2 rounded-lg flex items-center gap-2 hover:bg-gray-100">
+          <Link to="https://www.apple.com/fi/app-store/" className=" btn btn-outline bg-white border border-gray-300 shadow-sm px-4 py-3 rounded-lg flex items-center gap-2 hover:bg-gray-100">
              <span className='text-2xl text-[#00BFFC]'><IoLogoAppleAppstore /> </span><span className='text-xl'> App Store</span>
           </Link>
         </div>
