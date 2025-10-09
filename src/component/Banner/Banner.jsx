@@ -8,13 +8,13 @@ const Banner = () => {
     return (
         <div className="bg-gray-50 pt-16 text-center">
       <div className="max-w-4xl mx-auto px-4">
-        <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
-          We Build{" "}
+        <h1 className="text-4xl md:text-5xl font-bold text-gray-900 text-center ">
+          We Build <br />{" "}
           <span className="text-purple-600">Productive</span>{" "}
           Apps
         </h1>
 
-        <p className="mt-4 text-gray-500 max-w-2xl mx-auto">
+        <p className="mt-4 text-gray-500 max-w-3xl mx-auto text-center">
           At <span className="font-semibold text-gray-700">HERO.IO</span>, we craft innovative apps designed 
           to make everyday life simpler, smarter, and more exciting. 
           Our goal is to turn your ideas into digital experiences that truly make an impact.

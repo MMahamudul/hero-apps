@@ -30,7 +30,7 @@ const Home = () => {
             
                 </div>
                 <div className='flex justify-center'>
-                    <Link to ='/apps' className='btn btn-primary text-2xl  p-6 my-6 '>See All</Link>
+                    <Link to ='/apps' className='btn btn-primary text-lg  p-4 my-5 '>Show All</Link>
                 </div>
                 
         </div>
