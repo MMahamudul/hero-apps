@@ -4,6 +4,7 @@ import useApps from '../../hooks/useApps';
 import { PiDownloadSimpleBold } from "react-icons/pi";
 import { MdOutlineStarPurple500 } from "react-icons/md";
 import { MdRateReview } from "react-icons/md";
+import { XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Legend, Bar, Rectangle } from 'recharts';
 
 const AppDetails = () => {
 
@@ -11,7 +12,7 @@ const AppDetails = () => {
     const {apps, loading} = useApps();
     const filteredItem = apps.find((element)=> String(element.id) === id);
     if (loading) return <p>Loading...</p>
-    const {image, title, companyName, description, size, reviews, ratingAvg, downloads}= filteredItem || {};
+    const {image, title, companyName, description, size, reviews, ratingAvg, downloads, ratings}= filteredItem || {};
     const handleAddToInstallation = ()=>{
 
         const installedList = JSON.parse(localStorage.getItem('appList'));
@@ -51,6 +52,30 @@ const AppDetails = () => {
                 <div>
                 <h1 className='my-3 text-lg font-semibold'>Description</h1>
                 <p className='my-3 text-justify text-[#627382]'>{description}</p>
+            </div>
+            <div className='space-y-6'>
+                <h3 className='my-3 text-lg font-semibold'>Ratings</h3>
+                <div className='bg-base-100 rounded-xl h-80 p-1'>
+
+                <ResponsiveContainer width="100%" height="100%">
+                    <BarChart
+                layout="vertical"
+                    data={ratings}
+                    margin={{ top: 20, right: 30, left: 50, bottom: 20 }}
+                    >
+                    <CartesianGrid strokeDasharray="3 3" />
+                <XAxis type="number" domain={[0, 12000]} />
+                <YAxis type="category" dataKey="name" />
+                    <Tooltip />
+                <Bar dataKey="count" fill="#FF8C00" barSize={30} />
+                    </BarChart>
+                </ResponsiveContainer>
+
+                    
+                                                        
+
+                </div>
+
             </div>
         </div>
         
