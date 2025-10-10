@@ -8,7 +8,7 @@ import Swal from 'sweetalert2';
 
 const AppDetails = () => {
   const { id } = useParams();
-  const { apps, load} = useApps();
+  const { apps} = useApps();
 
   const filteredItem = apps.find(app => String(app.id) === id);
 
@@ -55,13 +55,7 @@ const AppDetails = () => {
       draggable: true
     });
   };
-if(load) return <div >
-    <span className="loading loading-bars loading-xs"></span>
-<span className="loading loading-bars loading-sm"></span>
-<span className="loading loading-bars loading-md"></span>
-<span className="loading loading-bars loading-lg"></span>
-<span className="loading loading-bars loading-xl"></span>
-    </div>
+
   return (
     <div>
     

@@ -5,7 +5,7 @@ import { Link } from 'react-router';
 
 
 const Applications = () => {
-  const { apps } = useApps();
+  const { apps,load } = useApps();
   const [search, setSearch] = useState('');
   const [filteredApps, setFilteredApps] = useState(apps);
   const [loading, setLoading] = useState(false);
@@ -32,7 +32,13 @@ const Applications = () => {
     return () => clearTimeout(timer);
   }, [search, apps]);
  
-
+if(load) return <div >
+    <span className="loading loading-bars loading-xs"></span>
+<span className="loading loading-bars loading-sm"></span>
+<span className="loading loading-bars loading-md"></span>
+<span className="loading loading-bars loading-lg"></span>
+<span className="loading loading-bars loading-xl"></span>
+    </div>
   return (
     <div>
       <h1 className='text-center mt-14 text-4xl font-bold'>Our All Applications</h1>
