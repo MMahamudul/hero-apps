@@ -23,7 +23,7 @@ const AppsData = ({data}) => {
     </h2>
     
     <div className=" flex card-actions justify-between">
-      <div className="badge badge-outline bg-[#F1F5E8]  text-[#00D390] p-3"><MdOutlineFileDownload />{downloads}</div>
+      <div className="badge badge-outline bg-[#F1F5E8]  text-[#00D390] p-3"><MdOutlineFileDownload />{downloads}M</div>
       <div className="badge badge-outline bg-[#FFF0E1] text-[#FF8811] p-3"><IoMdStar />{ratingAvg}</div>
     </div>
   </div>

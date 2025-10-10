@@ -6,9 +6,9 @@ import Banner from '../../component/Banner/Banner';
 import Flag from '../../component/Flag/Flag';
 
 const Home = () => {
-    const {apps, loading} = useApps()
+    const {apps, load} = useApps()
     const homeData = apps.slice(0,8)
-    if(loading) return <div >
+    if(load) return <div >
     <span className="loading loading-bars loading-xs"></span>
 <span className="loading loading-bars loading-sm"></span>
 <span className="loading loading-bars loading-md"></span>

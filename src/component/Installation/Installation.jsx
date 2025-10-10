@@ -53,7 +53,7 @@ const Installation = () => {
                     <div>
                         <label className='form-control w-full max-w-s'>
                         <select className='select select-bordered' value= {order} onChange={(e)=>setOrder(e.target.value)}>
-                            <option value="none">Sort by Size</option>
+                            <option value="none">Sort by Download</option>
                             <option value="downloads-desc">Low-High</option>
                             <option value="downloads-asc">High-Low</option>
                         </select>
@@ -71,7 +71,7 @@ const Installation = () => {
                             <h2 className="card-title">{app.title}</h2>
                             <div className='flex items-center justify-between'>
                             <div className='flex gap-6 flex-row'>
-                                <div className='flex items-center gap-1 text-lg text-[#54CF68] '><PiDownloadSimpleBold /> <p className='text-lg text-[#54CF68] '>{app.downloads}</p> </div>
+                                <div className='flex items-center gap-1 text-lg text-[#54CF68] '><PiDownloadSimpleBold /> <p className='text-lg text-[#54CF68] '>{app.downloads}M</p> </div>
                                 <div className='flex items-center gap-1 text-lg text-[#FF8811]'><MdOutlineStarPurple500 /> <p className='text-lg text-[#FF8811]' > {app.ratingAvg}</p> </div>
                                 <div><p className='text-lg font-bold' >{app.size}MB</p></div>
                             </div>
@@ -94,23 +94,3 @@ const Installation = () => {
 
 export default Installation;
 
-{/* <div>
-                    {appList.map(app=>{console.log(app);
-                         <div className="card card-side bg-base-100 shadow-sm">
-                        <figure>
-                            <img
-                            src={app.image}
-                            alt="App" />
-                        </figure>
-                        <div className="card-body">
-                            <h2 className="card-title">{app.title}</h2>
-                            <p>{app.downloads}</p>
-                            <p>{app.ratingAvg}</p>
-                            <p>{app.size}</p>
-                            <div className="card-actions justify-end">
-                            <button className="btn btn-primary">Watch</button>
-                            </div>
-                        </div>
-                </div>
-                    })}
-                </div> */}

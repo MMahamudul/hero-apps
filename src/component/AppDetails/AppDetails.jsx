@@ -8,7 +8,7 @@ import Swal from 'sweetalert2';
 
 const AppDetails = () => {
   const { id } = useParams();
-  const { apps, loading } = useApps();
+  const { apps, load} = useApps();
 
   const filteredItem = apps.find(app => String(app.id) === id);
 
@@ -20,13 +20,7 @@ const AppDetails = () => {
     setIsInstalled(isAlreadyInstalled);
   }, [filteredItem]);
 
-  if(loading) return <div >
-    <span className="loading loading-bars loading-xs"></span>
-<span className="loading loading-bars loading-sm"></span>
-<span className="loading loading-bars loading-md"></span>
-<span className="loading loading-bars loading-lg"></span>
-<span className="loading loading-bars loading-xl"></span>
-    </div>
+  
 
  
   if (!filteredItem) {
@@ -61,7 +55,13 @@ const AppDetails = () => {
       draggable: true
     });
   };
-
+if(load) return <div >
+    <span className="loading loading-bars loading-xs"></span>
+<span className="loading loading-bars loading-sm"></span>
+<span className="loading loading-bars loading-md"></span>
+<span className="loading loading-bars loading-lg"></span>
+<span className="loading loading-bars loading-xl"></span>
+    </div>
   return (
     <div>
     
@@ -71,7 +71,7 @@ const AppDetails = () => {
         </div>
 
         <div>
-          
+          <div>
 <h1 className='text-5xl font-bold mb-5'>{title}</h1>
           <p className='text-sm'>
             Developed by{" "}
@@ -79,12 +79,14 @@ const AppDetails = () => {
               {companyName}
             </span>
           </p>
-        
+          </div>
+          
+
           <div className='flex gap-8 mt-15'>
             <div className='flex flex-col justify-center items-center'>
               <span className='text-3xl text-[#54CF68]'><PiDownloadSimpleBold /></span>
               <span className='text-sm'>Downloads</span>
-              <span className='text-3xl font-bold'>{downloads}</span>
+              <span className='text-3xl font-bold'>{downloads}M</span>
             </div>
             <div className='flex flex-col justify-center items-center'>
               <span className='text-3xl text-[#FF8811]'><MdOutlineStarPurple500 /></span>

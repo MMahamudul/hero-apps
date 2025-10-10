@@ -77,8 +77,9 @@ const Applications = () => {
       )}
 
       
-      {!loading && filteredApps.length === 0 && (<h1 className='text-center text-5xl text-red-800 mt-6 font-bold'>
-          No apps found
+      {!loading && filteredApps.length === 0 && (
+        <h1 className='text-center text-5xl text-red-800 mt-6 font-bold'>
+          No apps found!!!!
         </h1>
         
       
